@@ -1,0 +1,16 @@
+eclipse.preferences.version=1
+encoding//src/com/kodewala/academy/inf/BankingSystem.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/BankingApplication.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/CalculateIncomeTax.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/CalculateOverTimePay.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/DeliveryChargeCalculator.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/ECommerceApplications.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/FinalBillCalculator.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/FoodDeliveryApplication.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/LoanEMICalculator.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/PaymentGateway.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/RideBookingApplication.java=UTF-8
+encoding//src/com/kodewala/functionalinterface/practise/WalletRecharge.java=UTF-8
+encoding//src/com/kodewala/inf/PaymentSystem.java=UTF-8
+encoding//src/com/kodewala/multipleinheritance/inf/BankingSystem.java=UTF-8
+encoding//src/com/kodewala/multipleinheritance/inf/OnlinePaymentGateway.java=UTF-8
